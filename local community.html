@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CommunityConnect – Local Community Portal</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0277bd, #29b6f6);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 28px;
+            letter-spacing: 1px;
+            font-weight: bold;
+        }
+
+        nav {
+            background: #015c8b;
+            padding: 12px;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+            padding: 6px 12px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #0277bd;
+            border-radius: 5px;
+        }
+
+        section {
+            width: 90%;
+            margin: 40px auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #015c8b;
+            margin-bottom: 20px;
+        }
+
+        /* NEWS SECTION */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .news-card {
+            background: white;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            padding: 15px;
+            transition: 0.3s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .news-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .news-title {
+            font-size: 18px;
+            margin: 8px 0;
+            color: #0277bd;
+            font-weight: bold;
+        }
+
+        /* EVENTS SECTION */
+        .event-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .event-box {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .event-date {
+            font-weight: bold;
+            color: #015c8b;
+        }
+
+        /* BUSINESS DIRECTORY */
+        .biz-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .biz-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #0277bd;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .biz-card:hover {
+            transform: translateX(5px);
+        }
+
+        /* FORUM SECTION */
+        .forum-box {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            width: 70%;
+            margin: auto;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .forum-box input,
+        .forum-box textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border-radius: 5px;
+            border: 1px solid #bbb;
+        }
+
+        .forum-btn {
+            background: #0277bd;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .forum-btn:hover {
+            background: #015c8b;
+        }
+
+        footer {
+            background: #015c8b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .news-grid, .biz-grid { grid-template-columns: repeat(2, 1fr); }
+            .event-list { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 600px) {
+            .news-grid, .biz-grid { grid-template-columns: 1fr; }
+            .forum-box { width: 95%; }
+        }
+    </style>
+</head>
+<body>
+
+<header>🏘️ CommunityConnect – Local Community Portal</header>
+
+<nav>
+    <a href="#news">News</a>
+    <a href="#events">Events</a>
+    <a href="#directory">Businesses</a>
+    <a href="#forum">Forum</a>
+</nav>
+
+<!-- NEWS SECTION -->
+<section id="news">
+    <h2>Latest Community News</h2>
+
+    <div class="news-grid">
+
+        <div class="news-card">
+            <img src="C:\Users\Animesh\Desktop\Web Designing\park.jpg">
+            <div class="news-title">New Park Renovation Completed</div>
+            <p>The city park has been upgraded with new lights, benches and a jogging track.</p>
+        </div>
+
+        <div class="news-card">
+            <img src="C:\Users\Animesh\Desktop\Web Designing\highway.jpg">
+            <div class="news-title">Road Repair Work Starting Soon</div>
+            <p>Main Avenue will undergo repairs this week causing temporary diversions.</p>
+        </div>
+
+        <div class="news-card">
+            <img src="C:\Users\Animesh\Desktop\Web Designing\lib.webp">
+            <div class="news-title">Community Library Reopens</div>
+            <p>The central community library is now open with new books and facilities.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- EVENTS SECTION -->
+<section id="events">
+    <h2>Upcoming Events</h2>
+
+    <div class="event-list">
+        <div class="event-box">
+            <div class="event-date">📅 Jan 12, 2026</div>
+            <h3>Local Food Festival</h3>
+            <p>Enjoy dishes from home chefs, live music & games.</p>
+        </div>
+
+        <div class="event-box">
+            <div class="event-date">📅 Jan 20, 2026</div>
+            <h3>Community Clean-Up Drive</h3>
+            <p>Join hands to clean the neighborhood streets.</p>
+        </div>
+
+        <div class="event-box">
+            <div class="event-date">📅 Feb 02, 2026</div>
+            <h3>Art & Craft Exhibition</h3>
+            <p>Local artists will showcase paintings and handmade crafts.</p>
+        </div>
+
+        <div class="event-box">
+            <div class="event-date">📅 Feb 14, 2026</div>
+            <h3>Valentine Charity Marathon</h3>
+            <p>Run for a cause – funds go to children’s education.</p>
+        </div>
+    </div>
+</section>
+
+<!-- BUSINESS DIRECTORY -->
+<section id="directory">
+    <h2>Local Business Directory</h2>
+
+    <div class="biz-grid">
+
+        <div class="biz-card">
+            <h3>🌮 Mama’s Kitchen</h3>
+            <p>Home-style food delivery service.</p>
+            <strong>Contact:</strong> 98765 43210
+        </div>
+
+        <div class="biz-card">
+            <h3>💈 FreshCuts Salon</h3>
+            <p>Men’s & Women’s grooming services.</p>
+            <strong>Contact:</strong> 87654 21098
+        </div>
+
+        <div class="biz-card">
+            <h3>📦 QuickFix Repairs</h3>
+            <p>Appliance repair & home electrician.</p>
+            <strong>Contact:</strong> 99887 66554
+        </div>
+
+        <div class="biz-card">
+            <h3>🍰 SweetHome Bakery</h3>
+            <p>Fresh cakes, cookies & pastries.</p>
+            <strong>Contact:</strong> 90909 12345
+        </div>
+
+        <div class="biz-card">
+            <h3>🏋️ FitZone Gym</h3>
+            <p>Affordable fitness & personal training.</p>
+            <strong>Contact:</strong> 91234 55443
+        </div>
+
+        <div class="biz-card">
+            <h3>🐾 PetCare Clinic</h3>
+            <p>Vet services & pet grooming.</p>
+            <strong>Contact:</strong> 99001 11223
+        </div>
+
+    </div>
+</section>
+
+<!-- FORUM SECTION -->
+<section id="forum">
+    <h2>Community Forum</h2>
+
+    <div class="forum-box">
+        <label>Topic Title</label>
+        <input type="text" placeholder="Enter your discussion topic">
+
+        <label>Your Message</label>
+        <textarea rows="5" placeholder="Write your message..."></textarea>
+
+        <button class="forum-btn">Post Message</button>
+    </div>
+</section>
+
+<footer>
+    © 2026 CommunityConnect – Your Local Community Portal
+</footer>
+
+</body>
+</html>
